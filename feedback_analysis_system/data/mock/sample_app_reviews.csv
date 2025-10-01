@@ -1,0 +1,17 @@
+review_id,platform,rating,review_text,user_name,date,app_version
+R001,iOS,1,"App crashes every time I try to open my profile. Very frustrating! Fix this bug ASAP.",John D,2024-01-15,2.3.1
+R002,Android,5,"Love the new dark mode feature! The app looks amazing now.",Sarah M,2024-01-16,2.3.1
+R003,iOS,2,"The loading times are unbearably slow. Takes forever to load my dashboard.",Mike R,2024-01-16,2.3.1
+R004,Android,4,"Good app overall but would love to see a calendar integration feature.",Emily K,2024-01-17,2.3.1
+R005,iOS,1,"Cannot login after the latest update. This is a critical issue!",David L,2024-01-17,2.3.1
+R006,Android,3,"The search function doesn't work properly. It misses obvious results.",Lisa P,2024-01-18,2.3.1
+R007,iOS,5,"Excellent customer support and great features. Highly recommend!",Robert T,2024-01-18,2.3.1
+R008,Android,2,"Please add export to PDF functionality. Really need this for reports.",Jennifer W,2024-01-19,2.3.1
+R009,iOS,1,"App freezes when uploading large files. Loses all progress. Very annoying.",Chris B,2024-01-19,2.3.1
+R010,Android,4,"Nice UI but needs more customization options for the homepage.",Amanda H,2024-01-20,2.3.1
+R011,iOS,5,"The new update is fantastic! Everything works smoothly now.",Tom K,2024-01-21,2.3.1
+R012,Android,3,"Decent app but crashes occasionally on Android 13.",Karen L,2024-01-21,2.3.1
+R013,iOS,1,"Lost all my data after the update! This is unacceptable!",Steve W,2024-01-22,2.3.1
+R014,Android,4,"Would be perfect if it had offline mode support.",Maria G,2024-01-22,2.3.1
+R015,iOS,5,"Best productivity app I've ever used!",Alex P,2024-01-23,2.3.1
+

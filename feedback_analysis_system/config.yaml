@@ -1,0 +1,121 @@
+# Feedback Analysis System Configuration
+
+app:
+  name: "Feedback Analysis System"
+  version: "1.0.0"
+  debug: false
+  description: "Intelligent User Feedback Analysis and Action System using CrewAI"
+
+# LLM Configuration
+llm:
+  provider: "openai"
+  model: "gpt-4"
+  temperature: 0.3
+  max_tokens: 2000
+  # API key should be set via OPENAI_API_KEY environment variable
+  # api_key: "your-api-key-here"
+
+# Agent Configurations
+agents:
+  csv_reader:
+    temperature: 0.1
+    verbose: true
+    allow_delegation: false
+  
+  classifier:
+    temperature: 0.3
+    verbose: true
+    allow_delegation: false
+    confidence_threshold: 0.6
+  
+  bug_analyst:
+    temperature: 0.2
+    verbose: true
+    allow_delegation: false
+  
+  feature_extractor:
+    temperature: 0.3
+    verbose: true
+    allow_delegation: false
+  
+  ticket_creator:
+    temperature: 0.1
+    verbose: true
+    allow_delegation: false
+  
+  quality_critic:
+    temperature: 0.2
+    verbose: true
+    allow_delegation: true
+
+# Processing Configuration
+processing:
+  batch_size: 10
+  enable_quality_check: true
+  auto_prioritize: true
+  max_retries: 3
+  timeout_seconds: 300
+  min_confidence: 0.6
+  ticket_prefix: 'TICK'
+  quality_threshold: 7
+
+# Feedback Categories
+categories:
+  - "Bug"
+  - "Feature Request"
+  - "Complaint"
+  - "Praise"
+  - "Question"
+  - "Other"
+
+# Priority Levels
+priority_levels:
+  - "Critical"
+  - "High"
+  - "Medium"
+  - "Low"
+
+# Ticket Status Options
+ticket_statuses:
+  - "Open"
+  - "In Progress"
+  - "Resolved"
+  - "Closed"
+  - "Deferred"
+
+# Data Directories
+data:
+  input_dir: "data/input"
+  output_dir: "data/output"
+  mock_dir: "data/mock"
+  archive_dir: "data/archive"
+
+# UI Configuration
+ui:
+  title: "AI Feedback Analysis System"
+  theme: "light"
+  show_stats: true
+  items_per_page: 50
+  enable_analytics: true
+
+# Export Configuration
+export:
+  format: "csv"  # csv, json, excel
+  include_metadata: true
+  timestamp_format: "%Y-%m-%d %H:%M:%S"
+
+# Logging Configuration
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR, CRITICAL
+  file: "logs/app.log"
+  console_output: true
+  max_file_size_mb: 10
+  backup_count: 5
+
+# Feature Flags
+features:
+  enable_sentiment_analysis: true
+  enable_duplicate_detection: true
+  enable_auto_tagging: true
+  enable_priority_prediction: true
+

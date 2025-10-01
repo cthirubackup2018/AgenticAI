@@ -1,0 +1,17 @@
+email_id,subject,body,sender_email,timestamp,priority
+E001,"Payment not processing","I've been trying to upgrade my account for the past 2 hours but the payment keeps failing. I've tried multiple cards. Please help!",customer1@example.com,2024-01-15 14:30:00,High
+E002,"Feature request: Bulk operations","Would be great to have bulk edit and delete operations instead of doing one at a time.",customer2@example.com,2024-01-15 09:45:00,Low
+E003,"Data export broken","When I try to export my data to CSV, I get an error message: 'Export failed - invalid format'. Tried multiple times.",customer3@example.com,2024-01-16 11:20:00,Medium
+E004,"Love the mobile app!","Just wanted to say the mobile app is fantastic. Much better than the competitors.",customer4@example.com,2024-01-16 16:10:00,Low
+E005,"Sync issues between devices","My data doesn't sync properly between my phone and desktop. Changes I make on one device don't appear on the other.",customer5@example.com,2024-01-17 08:15:00,High
+E006,"Request: API documentation","Are there any plans to release API documentation? Would love to integrate with our internal tools.",customer6@example.com,2024-01-17 13:40:00,Medium
+E007,"Account deletion not working","I tried to delete my account from settings but nothing happens when I click the delete button.",customer7@example.com,2024-01-18 10:25:00,Medium
+E008,"Suggestion: Dark mode for mobile","Desktop has dark mode but mobile doesn't. Please add dark mode to the mobile app!",customer8@example.com,2024-01-18 15:55:00,Low
+E009,"Critical: Data loss after update","After updating to version 2.3.1, all my saved projects are gone! This is a disaster. Need immediate help!",customer9@example.com,2024-01-19 07:30:00,Critical
+E010,"Thank you for quick support","Just wanted to thank the support team for resolving my issue so quickly. Great service!",customer10@example.com,2024-01-20 12:00:00,Low
+E011,"Unable to reset password","Password reset link doesn't work. Getting 404 error when clicking the link.",password_reset@example.com,2024-01-21 09:20:00,High
+E012,"Request: Keyboard shortcuts","Would love to have keyboard shortcuts for common actions to improve productivity.",shortcuts@example.com,2024-01-21 14:15:00,Low
+E013,"Bug: Notifications not working","Not receiving any email notifications even though they're enabled in settings.",notifications@example.com,2024-01-22 10:45:00,Medium
+E014,"Feature: Two-factor authentication","Please add 2FA for better security. This is essential for business accounts.",security@example.com,2024-01-22 16:30:00,High
+E015,"Compliment: Great UI design","The new UI design is beautiful and intuitive. Great job team!",design_lover@example.com,2024-01-23 11:00:00,Low
+
